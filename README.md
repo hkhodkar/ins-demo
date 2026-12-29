@@ -50,10 +50,12 @@ the Arabic wording yet.
 ```mermaid
 flowchart LR
   B["Browser<br/>React 19, TypeScript"] --> C["Caddy<br/>HTTPS, one origin"]
-  C --> S["Built<br/>React app"]
   C --> O["REST API<br/>Python, Odoo 20"]
-  O --> P[("PostgreSQL 16")]
+  C --> S["Built<br/>React app"]
   O -.-> L["Self-hosted model<br/>optional, private"]
+  O --> P[("PostgreSQL 16")]
+  S ~~~ E[" "]
+  style E fill:none,stroke:none
 ```
 
 | Part | Tools |
