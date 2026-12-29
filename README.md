@@ -1,12 +1,12 @@
 # INS: operations platform for commodity trading
 
-A web app that a trading company uses to follow its contracts, shipments, customs and teams.
+A web app for trading companies to follow their contracts, shipments, customs and teams.
 I designed and built it alone with React 19, TypeScript, Python (Odoo 20) and PostgreSQL.
 Version 1.0 was released in December 2026, and the first company goes live in January 2027.
 
 ![A tour of INS: dashboard, shipments, one shipment, case dashboards, organization chart, Ask, Arabic and dark mode](media/tour.gif)
 
-**[Watch the one-minute video](media/tour.mp4)** · Live demo and code walk-through on request:
+**[Watch the one-minute video](https://hkhodkar.github.io/ins-demo/)** · Live demo and code walk-through on request:
 [LinkedIn](https://www.linkedin.com/in/hatef-khodkar) · [hkhodkar.github.io](https://hkhodkar.github.io)
 
 > This repository shows the product: screenshots, a video and how it is built. The source code is
@@ -49,11 +49,11 @@ the Arabic wording yet.
 
 ```mermaid
 flowchart LR
-  B["Browser<br/>React 19 + TypeScript"] -->|HTTPS| C["Caddy<br/>one origin"]
-  C --> S["Built React app"]
-  C -->|REST API| O["Odoo 20<br/>Python modules"]
+  B["Browser<br/>React 19, TypeScript"] --> C["Caddy<br/>HTTPS, one origin"]
+  C --> S["Built<br/>React app"]
+  C --> O["REST API<br/>Python, Odoo 20"]
   O --> P[("PostgreSQL 16")]
-  O -.->|optional, private network only| L["Self-hosted<br/>language model"]
+  O -.-> L["Self-hosted model<br/>optional, private"]
 ```
 
 | Part | Tools |
